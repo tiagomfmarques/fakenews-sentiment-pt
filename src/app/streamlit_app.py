@@ -4,8 +4,8 @@ Deteção de notícias falsas (BERTimbau) + análise de sentimentos (XLM-RoBERTa
 Não depende de outros scripts do projeto: só precisa do exemplos.json na mesma pasta.
 Os modelos são descarregados do Hugging Face Hub no arranque e ficam em cache.
 Modelos:
-    https://huggingface.co/tiagomfmarques/bertimbau-fakenews-pt
-    https://huggingface.co/tiagomfmarques/xlmr-emocoes-pt
+    https://huggingface.co/anonymous270126/bertimbau-fakenews-pt
+    https://huggingface.co/anonymous270126/xlmr-emocoes-pt
 """
 
 import html
@@ -21,8 +21,8 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 
 # Configuração
-REPO_FAKE = "tiagomfmarques/bertimbau-fakenews-pt"
-REPO_EMO = "tiagomfmarques/xlmr-emocoes-pt"
+REPO_FAKE = "anonymous270126/bertimbau-fakenews-pt"
+REPO_EMO = "anonymous270126/xlmr-emocoes-pt"
 
 LINK_HF_FAKE = f"https://huggingface.co/{REPO_FAKE}"
 LINK_HF_EMO = f"https://huggingface.co/{REPO_EMO}"
