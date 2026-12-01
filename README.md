@@ -15,9 +15,9 @@ O sistema recebe uma notícia em português e faz duas análises:
 
 | Recurso | Link |
 |---|---|
-| Modelo de notícias falsas (BERTimbau) | [tiagomfmarques/bertimbau-fakenews-pt](https://huggingface.co/tiagomfmarques/bertimbau-fakenews-pt) |
-| Modelo de emoções (XLM-RoBERTa) | [tiagomfmarques/xlmr-emocoes-pt](https://huggingface.co/tiagomfmarques/xlmr-emocoes-pt) |
-| Demonstração | [Hugging Face Space](https://huggingface.co/spaces/tiagomfmarques/analise-noticias-pt) |
+| Modelo de notícias falsas (BERTimbau) | [tiagomfmarques/bertimbau-fakenews-pt](https://huggingface.co/anonymous270126/bertimbau-fakenews-pt) |
+| Modelo de emoções (XLM-RoBERTa) | [tiagomfmarques/xlmr-emocoes-pt](https://huggingface.co/anonymous270126/xlmr-emocoes-pt) |
+| Demonstração | [Hugging Face Space](https://huggingface.co/spaces/anonymous270126/analise-noticias-pt) |
 
 ## Resultados
 
